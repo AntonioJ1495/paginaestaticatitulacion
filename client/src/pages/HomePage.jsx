@@ -26,14 +26,14 @@ const testimonials = [
 ]
 
 const galleryImages = [
-  '/images/gallery-coffee-1.svg',
+  '/images/0bc92f780d394a4802f4e973de489ffb.jpg',
+  '/images/587579082682348276.jpg',
+  '/images/A_small_cup_of_coffee.jpg',
+  '/images/descarga.jpg',
+  '/images/enjoy-coffee.jpg',
+  '/images/love-coffee.jpg',
   '/images/gallery-coffee-2.svg',
-  '/images/gallery-coffee-3.svg',
-  '/images/gallery-coffee-4.svg',
   '/images/gallery-coffee-5.svg',
-  '/images/gallery-coffee-6.svg',
-  '/images/gallery-coffee-1.svg',
-  '/images/gallery-coffee-3.svg',
 ]
 
 function HomePage() {
